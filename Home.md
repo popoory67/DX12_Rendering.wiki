@@ -1,4 +1,4 @@
-# How to detect memory leak.
+# How to detect memory leaks.
 
 ## Heap
 In the case of heap memory, we can utilize the memory snapshot in Visual studio.
@@ -41,6 +41,8 @@ We are able to choose and detect the snapshot where it was called.
 Additionally, in the heap contents, we can view the native heap. From the left, "Object type", "Count", and "Size(bytes)".
 
 And it contrasts with the dump data that we verified.
+
+There are several ways to check for memory leaks. However, in this case, we are comparing the memory size between the dump data and the native heap size.
 
 ![image](https://github.com/popoory67/DX12_Rendering/assets/14798802/b8acd030-f154-4f26-abba-5c2bff1b02af)
 
