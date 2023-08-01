@@ -30,7 +30,7 @@ Dumping objects ->
 Object dump complete.
 ```
 
-Now we use the memory snapshot.
+Now we use the memory snapshot. I recommend you verify Visual studio document.
 
 <https://learn.microsoft.com/en-us/visualstudio/profiling/memory-usage?view=vs-2022>
 
