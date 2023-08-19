@@ -1,4 +1,4 @@
-# How to detect memory leaks.
+# How to detect memory leaks
 
 ## Heap
 In the case of heap memory, we can utilize the memory snapshot in Visual studio.<br>To begin using it, we need to first set up the code as shown below if we use the memory dump.
