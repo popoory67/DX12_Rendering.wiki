@@ -24,7 +24,8 @@ Dumping objects ->
 Object dump complete.
 ```
 
-Now we use the memory snapshot. I recommend you verify Visual studio document.<br><https://learn.microsoft.com/en-us/visualstudio/profiling/memory-usage?view=vs-2022>
+Now we use the memory snapshot. I recommend you verify Visual studio document.
+> <https://learn.microsoft.com/en-us/visualstudio/profiling/memory-usage?view=vs-2022>
 
 Selected the "Memory Usage" mode and made a memory snapshot of when we think it has trouble.<br>We are able to choose and detect the snapshot where it was called.<br>Additionally, in the heap contents, we can view the native heap. From the left, "Object type", "Count", and "Size(bytes)".<br>And it contrasts with the dump data that we verified.<br>There are several ways to check for memory leaks. However, in this case, we are comparing the memory size between the dump data and the native heap size.
 
