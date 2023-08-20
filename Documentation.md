@@ -35,13 +35,13 @@ The different stages of the render pass in the CPU and the rendering pipeline in
  
 ### 3. Legibility
 Their role is ensured by the task. It reduces modification and it is more extended.
- 
+
 ***
 
 # How to detect memory leaks
 
 ## Heap
-In the case of heap memory, we can utilize the memory snapshot in Visual studio.<br>To begin using it, we need to first set up the code as shown below if we use the memory dump.
+In the case of heap memory, we can utilize the memory snapshot in Visual studio. To begin using it, we need to first set up the code as shown below if we use the memory dump.
 
 ```
 #if defined(DEBUG) | defined(_DEBUG)
@@ -49,7 +49,7 @@ In the case of heap memory, we can utilize the memory snapshot in Visual studio.
 #endif
 ```
 
-After then, we enter the program on debug mode.<br>We can view a memory dump in the output window if the program reaches the end.<br>Here is an example dump.
+After then, we enter the program on debug mode. We can view a memory dump in the output window if the program reaches the end.<br>Here is an example dump.
 ```
 Detected memory leaks!
 Dumping objects ->
@@ -67,7 +67,7 @@ Object dump complete.
 Now we use the memory snapshot. I recommend you verify Visual studio document.
 > <https://learn.microsoft.com/en-us/visualstudio/profiling/memory-usage?view=vs-2022>
 
-Selected the "Memory Usage" mode and made a memory snapshot of when we think it has trouble.<br>We are able to choose and detect the snapshot where it was called.<br>Additionally, in the heap contents, we can view the native heap. From the left, "Object type", "Count", and "Size(bytes)".<br>And it contrasts with the dump data that we verified.<br>There are several ways to check for memory leaks. However, in this case, we are comparing the memory size between the dump data and the native heap size.
+Selected the "Memory Usage" mode and made a memory snapshot of when we think it has trouble. We are able to choose and detect the snapshot where it was called. Additionally, in the heap contents, we can view the native heap. From the left, "Object type", "Count", and "Size(bytes)". And it contrasts with the dump data that we verified. There are several ways to check for memory leaks. However, in this case, we are comparing the memory size between the dump data and the native heap size.
 
 ![image](https://github.com/popoory67/DX12_Rendering/assets/14798802/b8acd030-f154-4f26-abba-5c2bff1b02af)
 
