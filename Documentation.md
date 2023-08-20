@@ -1,3 +1,43 @@
+# About this project
+With DirectX 12 and multithreading, this project aims to be organized.
+
+They are structured because of the following reasons.
+<br><br>
+
+## DirectX 12 and Multithreaded Rendering
+Effective resource management and multithreading are possible with DirectX 12.
+
+### 1. Fast and efficient processing
+The memory bandwidth in CPU is relatively less than that in GPU, which processes enormous amounts of data each clock. Because of this, there may occasionally be a bottleneck between CPU and GPU. Workload distribution and the design of DirectX 12 could make it better. For instance, the DirectX 12 principle allows command lists to exist in several places and be managed by various threads.
+ 
+### 2. Resource optimization
+The developer is directly able to control resources. Resource states can be managed and recycled without unnecessary transition.
+ 
+### 3. Scheduling
+Command list and Command queue can be immediately accessed when the developer need to handle them.
+<br><br>
+
+## The advantage of Task graph
+DirectX 12, on the other hand, has disadvantages as mentioned above.
+
+* Synchronization issue<br>The concurrency problem can happen when a resource can be accessed concurrently by the CPU and GPU.<br>
+* Code complexity<br>The developer has to comprehend the abstracted structure of DirectX 12. When the developer uses of the API, it could be challenging.<br>
+* State management problem<br>The developer has to take control over a command because the state in which the GPU is executing it is not guaranteed.<br>
+* Dependency<br>In a multithreaded context, the task processing encounters the dependency. Specifically, in the rendering pipeline, it is easily carried out.<br>
+ 
+### 1. Dependency management
+When the render pass is executed in the rendering pipeline, the dependency can happen between each pass.<br>(e.g : Post-Processing must be processed after the geometry pass has been completed).
+
+Task graph is a great strategy for dependency management.
+ 
+### 2. Concurrency problem improvement
+The different stages of the render pass in the CPU and the rendering pipeline in the GPU can be accessed because the resource is shared. The task graph ensures that tasks are in the proper order to prevent the concurrency problem.
+ 
+### 3. Legibility
+Their role is ensured by the task. It reduces modification and it is more extended.
+ 
+***
+
 # How to detect memory leaks
 
 ## Heap
